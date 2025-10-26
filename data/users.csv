@@ -1,0 +1,6 @@
+name.firstName,name.lastName,age,address.line1,address.line2,address.city,address.state,gender,phone.mobile,phone.home
+Rohit,Prasad,35,A-563 Rakshak Society,New Pune Road,Pune,Maharashtra,male,9876543210,020-12345678
+Priya,Sharma,28,B-101 Green Valley,MG Road,Mumbai,Maharashtra,female,9876543211,022-87654321
+Amit,Kumar,45,C-204 Sunrise Apartments,Whitefield,Bangalore,Karnataka,male,9876543212,080-23456789
+Sneha,Patel,19,D-305 Royal Residency,SG Highway,Ahmedabad,Gujarat,female,9876543213,079-34567890
+Rajesh,Verma,62,E-406 Silver Oak,Sector 21,Noida,Uttar Pradesh,male,9876543214,0120-4567891
